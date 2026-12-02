@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100" role="img" aria-label="Animated GitHub icon">
+  <defs>
+    <clipPath id="octo-circle-clip">
+      <circle cx="50" cy="50" r="33.5" />
+    </clipPath>
+    <style>
+      .outer-frame {
+        transform-origin: 50px 50px;
+        animation: framePulse 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .blue-intro {
+        animation: blueFlash 3.2s ease-in-out infinite;
+      }
+      .circle-pop {
+        transform-origin: 50px 50px;
+        animation: circlePop 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .octo-body {
+        transform-origin: 50px 83px;
+        animation: bodyRise 3.2s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+      }
+      .octo-arm {
+        transform-origin: 43px 70px;
+        animation: armWave 3.2s ease-in-out infinite;
+      }
+
+      @keyframes framePulse {
+        0%, 100% { transform: scale(0.95); }
+        14%, 84%  { transform: scale(1); }
+      }
+
+      @keyframes blueFlash {
+        0%, 100% { opacity: 1; }
+        15%, 83% { opacity: 0; }
+      }
+
+      @keyframes circlePop {
+        0%, 100% { transform: scale(0.42); }
+        16%, 84% { transform: scale(1); }
+      }
+
+      @keyframes bodyRise {
+        0%, 100% { transform: translateY(10px) scale(0.92); }
+        18%, 82% { transform: translateY(0px) scale(1); }
+      }
+
+      @keyframes armWave {
+        0%, 16%   { transform: rotate(10deg); }
+        30%       { transform: rotate(-15deg); }
+        44%       { transform: rotate(11deg); }
+        58%       { transform: rotate(-15deg); }
+        72%       { transform: rotate(8deg); }
+        84%, 100% { transform: rotate(0deg); }
+      }
+    </style>
+  </defs>
+
+  <!-- Outer rounded square (subtle stroke keeps edge crisp on GitHub dark mode) -->
+  <g class="outer-frame">
+    <rect x="6" y="6" width="88" height="88" rx="22" fill="#000000" stroke="#30363d" stroke-width="1.5" />
+    <!-- Blue border + crisp white inner rim from intro frame -->
+    <g class="blue-intro">
+      <rect x="11" y="11" width="78" height="78" rx="18" fill="none" stroke="#1835a8" stroke-width="10" />
+      <rect x="16.5" y="16.5" width="67" height="67" rx="14" fill="none" stroke="#ffffff" stroke-width="1.2" opacity="0.85" />
+    </g>
+  </g>
+
+  <!-- White inner circle + Octocat -->
+  <g class="circle-pop">
+    <circle cx="50" cy="50" r="33.5" fill="#ffffff" />
+
+    <g clip-path="url(#octo-circle-clip)">
+      <g class="octo-body">
+        <!-- Waving tentacle -->
+        <g class="octo-arm">
+          <path
+            d="M 43.8 68.5
+               C 37.2 68.5, 34.0 64.5, 31.4 60.4
+               C 29.4 57.2, 27.1 55.2, 24.1 55.0
+               C 22.8 54.9, 22.6 56.3, 23.8 57.1
+               C 26.2 58.6, 27.8 60.8, 29.3 63.8
+               C 31.7 68.4, 36.3 72.5, 43.8 72.1 Z"
+            fill="#000000"
+          />
+          <circle cx="27.2" cy="58.1" r="0.95" fill="#ffffff" />
+          <circle cx="30.3" cy="61.4" r="1.05" fill="#ffffff" />
+          <circle cx="33.6" cy="65.2" r="1.15" fill="#ffffff" />
+          <circle cx="37.8" cy="68.5" r="1.20" fill="#ffffff" />
+        </g>
+
+        <!-- Octocat head, ears, and torso -->
+        <path
+          d="M 50 30.2
+             C 46.6 30.2, 43.8 30.8, 41.7 31.6
+             C 38.0 28.4, 35.3 28.4, 34.6 28.7
+             C 33.4 31.8, 34.2 34.2, 34.6 35.0
+             C 32.3 37.5, 31.0 40.6, 31.0 44.4
+             C 31.0 54.6, 38.4 58.0, 44.6 58.9
+             C 43.4 60.0, 42.6 61.8, 42.6 64.5
+             L 42.6 85
+             L 57.4 85
+             L 57.4 64.5
+             C 57.4 61.8, 56.6 60.0, 55.4 58.9
+             C 61.6 58.0, 69.0 54.6, 69.0 44.4
+             C 69.0 40.6, 67.7 37.5, 65.4 35.0
+             C 65.8 34.2, 66.6 31.8, 65.4 28.7
+             C 64.7 28.4, 62.0 28.4, 58.3 31.6
+             C 56.2 30.8, 53.4 30.2, 50 30.2 Z"
+          fill="#000000"
+        />
+      </g>
+    </g>
+  </g>
+</svg>
