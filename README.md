@@ -1,16 +1,14 @@
 # Mantis 🕷️
 
-<div>
-DS undergrad exploring where AI, security, and policy collide.
-I'm a Data Science major at <a href="https://www.iitm.ac.in/the-institute/about-iit-madras/overview">IIT Madras</a>, building at the intersection of AI systems, cybersecurity, and the policy questions neither field likes to answer. Most of what I build ends up here sooner or later this is essentially my open notebook.
-</div>
-
+Nonchalant researcher poking around where AI, security, and policy collide. Just building stuff around the weird policy questions neither field likes to answer. Most of what I make during mellow hours ends up here eventually. This is essentially my nocturnal open notebook, when I'm not clocked in.
 <p align="center">
-  <img src="./terminal.svg" alt="Terminal" />
+  <a href="https://www.mantisdarling.in/">
+    <img alt="MANTIS" width="880" src="https://files.catbox.moe/woc5hz.gif" />
+  </a>
 </p>
 
-
 ---
+
 LEARNING!!
 
-> *"The best way to understand a system is to try to break it."*
+> *"The best way to understand a system is to try to break it."
